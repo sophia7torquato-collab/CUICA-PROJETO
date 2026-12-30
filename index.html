@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cuíca · Rede de oportunidades para mulheres mães</title>
+  <meta name="description" content="Uma rede de oportunidades, desenvolvimento e apoio para mulheres mães que desejam continuar construindo seus próprios caminhos.">
+  <meta name="theme-color" content="#FAF7F2">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23FCEEF0' stroke='%232E2926' stroke-width='3'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' text-anchor='middle' fill='%232E2926'%3EC%3C/text%3E%3Cpath d='M38 10 L44 4' stroke='%23E89CA8' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#topo" class="brand-logo" aria-label="Cuíca - Página inicial">
+        <svg class="brand-icon" viewBox="0 0 64 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <!-- Corpo e cauda enrolada da mãe cuíca -->
+          <path d="M14 29C14 22 20 17 29 17C38 17 44 21 46 27C48 27 54 25 56 19C58 13 54 9 49 11C46 12 46 16 49 17" stroke="#3E2F26" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Cabeça e focinho -->
+          <path d="M14 29L8 27C6.5 26.5 6.5 25 8 24.5L15 21" stroke="#3E2F26" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Orelha da mãe -->
+          <path d="M16 19C15 15 19 14 20 18" stroke="#3E2F26" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="17.8" cy="17.5" r="1.2" fill="#E89CA8"/>
+          <!-- Mancha do olho e nariz -->
+          <ellipse cx="13.5" cy="24" rx="2.2" ry="1.4" fill="#3E2F26"/>
+          <circle cx="13.3" cy="23.8" r="0.5" fill="#FFFFFF"/>
+          <circle cx="7.5" cy="25.8" r="1.3" fill="#E89CA8"/>
+          <!-- Patinhas -->
+          <path d="M19 30V35M25 30V35M38 30V35M43 29V35" stroke="#3E2F26" stroke-width="2" stroke-linecap="round"/>
+          <!-- Filhote nas costas -->
+          <path d="M25 17C26 12 31 11 35 13C38 14.5 39 17 38 19" stroke="#3E2F26" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M27 12.5C26.5 10.5 28.5 10 29 12" stroke="#3E2F26" stroke-width="1.5" stroke-linecap="round"/>
+          <circle cx="28" cy="14.2" r="1" fill="#3E2F26"/>
+        </svg>
+        <span class="brand-name">Cu<span class="brand-i">i<span class="brand-accent">´</span></span>ca</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">
+        <span class="menu-toggle-barra" aria-hidden="true"></span>
+        <span class="menu-toggle-barra" aria-hidden="true"></span>
+        <span class="menu-toggle-barra" aria-hidden="true"></span>
+      </button>
+
+      <nav id="menu-principal" class="nav" aria-label="Navegação principal">
+        <ul class="nav-lista">
+          <li><a href="#inicio" data-rota="inicio">Início</a></li>
+          <li><a href="#oportunidades" data-rota="oportunidades">Oportunidades</a></li>
+          <li><a href="#voluntariado" data-rota="voluntariado">Voluntariado</a></li>
+          <li><a href="#capacitacao" data-rota="capacitacao">Capacitação</a></li>
+          <li><a href="#acolhimento" data-rota="acolhimento">Acolhimento</a></li>
+          <li><a href="#maes-empreendedoras" data-rota="maes-empreendedoras">Mães Empreendedoras</a></li>
+          <li><a href="#em-breve" data-rota="em-breve">Em Breve</a></li>
+          <li><a href="#pitch" data-rota="pitch" class="nav-pitch">Pitch <span aria-hidden="true">▶</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- =====================================================
+         1. INÍCIO
+         ===================================================== -->
+    <section id="inicio" class="pagina" data-titulo="Início" aria-labelledby="hero-titulo">
+
+      <!-- Hero -->
+      <div class="hero">
+        <div class="container hero-grid">
+          <div class="hero-texto">
+            <p class="kicker">Cuíca · rede de mulheres mães</p>
+            <h1 id="hero-titulo" class="hero-titulo">Você não precisa deixar seus sonhos pelo caminho para carregar quem ama.</h1>
+            <p class="hero-subtitulo">Uma rede de oportunidades, desenvolvimento e apoio para mulheres mães que desejam continuar construindo seus próprios caminhos.</p>
+            <div class="grupo-botoes">
+              <a href="#oportunidades" class="btn btn-primario">Encontre oportunidades</a>
+              <a href="#quem-somos" class="btn btn-contorno">Conheça a Cuíca</a>
+            </div>
+          </div>
+
+          <div class="hero-arte" aria-hidden="true">
+            <div class="moldura-listrada">
+              <div class="cartao-papel">
+                <svg class="doodle-cuica" viewBox="0 0 140 92" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <!-- Rabo enrolado -->
+                  <path d="M98 62 C118 62 128 46 122 30 C118 20 107 20 106 28 C105 34 112 37 115 33"/>
+                  <!-- Corpo da cuíca mãe -->
+                  <path d="M26 60 C24 49 36 42 50 43 C62 39 84 40 96 52 C102 58 100 68 92 70 L38 70 C30 70 27 65 26 60Z" fill="#FAF7F2"/>
+                  <!-- Orelhas da mãe -->
+                  <circle cx="42" cy="40" r="5" fill="#FAF7F2"/>
+                  <circle cx="42" cy="40" r="2.2" fill="#E89CA8" stroke="none"/>
+                  <!-- Olho e focinho da mãe -->
+                  <circle cx="36" cy="52" r="1.8" fill="currentColor" stroke="none"/>
+                  <circle cx="24" cy="58" r="2.8" fill="#E89CA8" stroke="none"/>
+                  <!-- Bochecha -->
+                  <ellipse cx="42" cy="57" rx="3.2" ry="2" fill="#FCEEF0" stroke="none"/>
+                  <!-- Patinhas -->
+                  <path d="M44 70 L42 78 M56 70 L55 78 M78 70 L77 78 M90 70 L91 78"/>
+                  <!-- Filhote nas costas -->
+                  <path d="M56 44 C56 32 68 27 79 31 C86 34 88 42 84 46" fill="#FAF7F2"/>
+                  <circle cx="63" cy="31" r="3.4" fill="#FAF7F2"/>
+                  <circle cx="63" cy="31" r="1.5" fill="#E89CA8" stroke="none"/>
+                  <circle cx="60" cy="37" r="1.3" fill="currentColor" stroke="none"/>
+                  <circle cx="55" cy="39" r="1.8" fill="#E89CA8" stroke="none"/>
+                </svg>
+                <p class="cartao-manuscrito">Carregar junto.<br>Abrir caminhos.</p>
+                <span class="cartao-assinatura">— Cuíca</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Faixa decorativa -->
+      <div class="faixa-marquee" aria-hidden="true">
+        <div class="faixa-trilho">
+          <span>Carregar junto</span><span>Abrir caminhos</span><span>Uma rede para caminhar e crescer juntas</span>
+          <span>Carregar junto</span><span>Abrir caminhos</span><span>Uma rede para caminhar e crescer juntas</span>
+          <span>Carregar junto</span><span>Abrir caminhos</span><span>Uma rede para caminhar e crescer juntas</span>
+          <span>Carregar junto</span><span>Abrir caminhos</span><span>Uma rede para caminhar e crescer juntas</span>
+        </div>
+      </div>
+
+      <!-- Bloco de proposta -->
+      <section id="proposta" class="secao" aria-labelledby="proposta-titulo">
+        <div class="container estreito centro">
+          <h2 id="proposta-titulo" class="titulo-secao">Porque toda mulher merece espaço para crescer.</h2>
+          <p class="texto-grande">A maternidade transforma vidas, mas não deveria limitar possibilidades. A Cuíca conecta mulheres mães a oportunidades profissionais, capacitação, iniciativas de desenvolvimento e redes de apoio. Um espaço para compartilhar conhecimento, fortalecer trajetórias e ampliar horizontes.</p>
+          <p class="destaque-manuscrito">Uma rede para caminhar e crescer juntas.</p>
+          <a href="#quem-somos" class="btn btn-contorno">Conheça nossa história <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
+      <div class="divisor-traco" aria-hidden="true"></div>
+
+      <!-- Quem somos -->
+      <section id="quem-somos" class="secao" aria-labelledby="quem-somos-titulo">
+        <div class="container grid-duas-colunas">
+          <header class="cabecalho-lateral">
+            <p class="kicker">Quem somos</p>
+            <h2 id="quem-somos-titulo" class="titulo-secao">A maternidade transforma vidas. Não deveria limitar possibilidades.</h2>
+          </header>
+          <div class="texto-corrido">
+            <p>A Cuíca nasceu de uma inquietação: por que tantas mulheres ainda precisam enfrentar tantas barreiras para construir uma trajetória profissional depois de se tornarem mães?</p>
+            <p>Entre a busca por uma oportunidade, a necessidade de conciliar diferentes responsabilidades e o desejo de continuar crescendo, muitas mulheres encontram um mercado de trabalho que ainda não reconhece plenamente suas realidades e potencialidades.</p>
+            <p>Acreditamos que talento, ambição e capacidade profissional não deixam de existir com a maternidade. Toda mulher merece encontrar espaço para desenvolver suas habilidades, conquistar autonomia e construir uma trajetória que faça sentido para sua vida.</p>
+            <p>Por isso, criamos a Cuíca: um ecossistema de empregabilidade, desenvolvimento profissional e apoio mútuo para mulheres mães, cis e trans.</p>
+            <p>Reunimos oportunidades de trabalho, capacitação, iniciativas de voluntariado, redes de acolhimento e uma vitrine para mães empreendedoras. Mais do que aproximar mulheres de oportunidades, queremos contribuir para que elas tenham condições de construir seus próprios caminhos.</p>
+            <p class="destaque-manuscrito">Porque toda mulher merece espaço para crescer.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Por que Cuíca? -->
+      <section id="por-que-cuica" class="secao secao-listrada" aria-labelledby="por-que-titulo">
+        <div class="container">
+          <div class="cartao-moldura">
+            <p class="kicker">Nosso nome</p>
+            <h2 id="por-que-titulo" class="titulo-secao">Por que Cuíca?</h2>
+            <div class="texto-corrido">
+              <p>A cuíca é um pequeno mamífero brasileiro que carrega seus filhotes junto ao corpo enquanto segue seu caminho. Foi nesse gesto que encontramos a inspiração para o nosso nome.</p>
+              <p>Enxergamos nessa relação uma representação do que tantas mulheres vivem: o desejo de cuidar de quem amam sem precisar abrir mão dos próprios caminhos.</p>
+              <p>A Cuíca representa o vínculo, o cuidado e a possibilidade de seguir em frente. Mas também representa algo em que acreditamos profundamente: nenhuma mulher deveria precisar enfrentar essa jornada sozinha.</p>
+              <p>Criamos uma rede para aproximar oportunidades, compartilhar conhecimento e fortalecer mulheres que desejam continuar crescendo, trabalhando, empreendendo e realizando.</p>
+            </div>
+            <p class="destaque-manuscrito">Carregar junto. Abrir caminhos.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Como contribuir -->
+      <section id="como-contribuir" class="secao" aria-labelledby="contribuir-titulo">
+        <div class="container">
+          <header class="cabecalho-secao centro estreito">
+            <p class="kicker">Como contribuir</p>
+            <h2 id="contribuir-titulo" class="titulo-secao">Uma rede para caminhar e crescer juntas.</h2>
+            <p class="texto-grande">Acreditamos que ampliar oportunidades para mulheres mães é uma construção coletiva. Existem muitas formas de participar e ajudar essa rede a crescer.</p>
+          </header>
+
+          <div class="grid-contribuir">
+            <article class="card-contribuir">
+              <span class="card-numero" aria-hidden="true">01</span>
+              <h3>Compartilhe oportunidades</h3>
+              <p>Conhece uma empresa que valoriza a inclusão, oferece condições flexíveis de trabalho ou mantém iniciativas voltadas às mulheres mães? Ajude a fazer essas oportunidades chegarem mais longe. Indique vagas, bancos de talentos e programas de desenvolvimento para o nosso banco de oportunidades.</p>
+              <button type="button" class="btn btn-primario" data-abrir-modal="modal-sugerir">Indique uma oportunidade</button>
+            </article>
+            <article class="card-contribuir">
+              <span class="card-numero" aria-hidden="true">02</span>
+              <h3>Seja mentora</h3>
+              <p>Conhecimento também abre portas. Compartilhe sua experiência profissional, ajude outra mulher a desenvolver suas habilidades e contribua para a construção de novos caminhos. Estamos construindo uma rede de mentoria para conectar profissionais dispostas a compartilhar conhecimentos com mulheres mães que desejam crescer, mudar de carreira ou alcançar novos objetivos.</p>
+              <a href="#mentoria" class="btn btn-primario" data-tipo-mentoria="mentora">Quero ser mentora</a>
+            </article>
+            <article class="card-contribuir">
+              <span class="card-numero" aria-hidden="true">03</span>
+              <h3>Apoie mães empreendedoras</h3>
+              <p>Por trás de cada negócio existe trabalho, criatividade e uma mulher construindo suas próprias possibilidades. Conheça nossa vitrine de mães empreendedoras, descubra seus produtos e serviços, contrate e compartilhe. Cada escolha ajuda a fortalecer negócios e ampliar possibilidades de geração de renda.</p>
+              <a href="#maes-empreendedoras" class="btn btn-primario">Conheça os negócios</a>
+            </article>
+          </div>
+
+          <div class="fechamento-contribuir centro estreito">
+            <h3 class="titulo-manuscrito">Faça parte dessa rede.</h3>
+            <p>Seja compartilhando uma oportunidade, dividindo conhecimento ou apoiando um negócio, sua participação ajuda a construir novos caminhos.</p>
+            <button type="button" class="btn btn-contorno" data-abrir-modal="modal-sugerir">Quero contribuir <span aria-hidden="true">→</span></button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Manifesto -->
+      <section id="manifesto" class="secao secao-manifesto" aria-labelledby="manifesto-titulo">
+        <div class="container estreito centro">
+          <p class="kicker">Manifesto</p>
+          <h2 id="manifesto-titulo" class="titulo-secao">Acreditamos em caminhos possíveis</h2>
+          <div class="manifesto-texto">
+            <p>Acreditamos que uma mulher pode ser muitas coisas.</p>
+            <p>Pode ser mãe, profissional, empreendedora, estudante, líder. Pode querer recomeçar, crescer, experimentar e descobrir novos caminhos.</p>
+            <p>Acreditamos que a maternidade não deveria diminuir horizontes, interromper sonhos ou determinar até onde uma mulher pode chegar.</p>
+            <p>Sabemos que, para muitas mães, construir uma trajetória profissional também significa lidar com escolhas difíceis, renúncias e, tantas vezes, com a culpa de não conseguir estar em todos os lugares ao mesmo tempo.</p>
+            <p>Mas acreditamos que uma mulher não deveria precisar escolher entre cuidar de quem ama e cuidar dos próprios sonhos. Nem sentir culpa por desejar construir uma vida que também seja sua.</p>
+            <p>Ser mãe não anula a mulher que existe além da maternidade. Seus planos, suas ambições e sua vontade de crescer continuam merecendo espaço.</p>
+            <p class="manifesto-pausa">É por isso que existimos.</p>
+            <p>Para aproximar pessoas, fazer oportunidades circularem e fortalecer redes que permitam às mulheres construir seus próprios caminhos com mais autonomia, apoio e possibilidades.</p>
+            <p>Porque cuidar de quem amamos e continuar construindo nossos próprios sonhos não deveriam ser escolhas incompatíveis.</p>
+          </div>
+          <p class="manifesto-destaque">Você não precisa deixar seus sonhos pelo caminho para carregar quem ama.</p>
+          <p class="destaque-manuscrito">Há muitos caminhos possíveis. E nenhum deles precisa ser percorrido sozinha.</p>
+        </div>
+      </section>
+    </section>
+
+    <!-- =====================================================
+         2. OPORTUNIDADES
+         ===================================================== -->
+    <section id="oportunidades" class="pagina" data-titulo="Oportunidades" aria-labelledby="oportunidades-titulo" hidden>
+      <div class="cabecalho-pagina">
+        <div class="container">
+          <p class="kicker">Mural colaborativo</p>
+          <h1 id="oportunidades-titulo" class="titulo-pagina">Oportunidades</h1>
+          <p class="texto-grande">Vagas, bancos de talentos e iniciativas reunidas em um só lugar. Cada card leva direto ao link oficial.</p>
+        </div>
+      </div>
+
+      <div class="container secao-compacta">
+        <div class="barra-ferramentas">
+          <div class="campo-busca">
+            <label for="busca-oportunidades" class="sr-only">Buscar oportunidades</label>
+            <svg class="icone-busca" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+            <input type="search" id="busca-oportunidades" placeholder="Buscar empresa ou benefício" autocomplete="off">
+          </div>
+          <button type="button" class="btn btn-primario" data-abrir-modal="modal-sugerir">+ Indicar oportunidade</button>
+        </div>
+
+        <div class="filtros-oportunidades" role="group" aria-label="Filtrar oportunidades por categoria">
+          <button type="button" class="filtro-btn ativo" data-filtro="todas" aria-pressed="true">Todas</button>
+          <button type="button" class="filtro-btn" data-filtro="remoto" aria-pressed="false">Remoto</button>
+          <button type="button" class="filtro-btn" data-filtro="flexivel" aria-pressed="false">Flexível</button>
+          <button type="button" class="filtro-btn" data-filtro="banco-de-talentos" aria-pressed="false">Banco de talentos</button>
+          <button type="button" class="filtro-btn" data-filtro="afirmativa-mulheres" aria-pressed="false">Afirmativa mulheres</button>
+          <button type="button" class="filtro-btn" data-filtro="capacitacao" aria-pressed="false">Capacitação</button>
+          <button type="button" class="filtro-btn" data-filtro="voluntariado" aria-pressed="false">Voluntariado</button>
+          <button type="button" class="filtro-btn" data-filtro="apoio-psicologico" aria-pressed="false">Apoio psicológico</button>
+        </div>
+
+        <p class="contador-resultados" id="contador-oportunidades" aria-live="polite"></p>
+
+        <div class="grid-cards" id="lista-oportunidades"></div>
+
+        <p class="nota-regra">
+          <strong>Como funciona:</strong> vagas ficam no ar por 3 meses a partir da data de cadastro. Bancos de talentos permanecem abertos sempre.
+        </p>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         3. VOLUNTARIADO
+         ===================================================== -->
+    <section id="voluntariado" class="pagina" data-titulo="Voluntariado" aria-labelledby="voluntariado-titulo" hidden>
+      <div class="cabecalho-pagina">
+        <div class="container">
+          <p class="kicker">Impacto social</p>
+          <h1 id="voluntariado-titulo" class="titulo-pagina">Voluntariado</h1>
+          <p class="texto-grande">Iniciativas para doar tempo e talento em projetos de impacto social.</p>
+        </div>
+      </div>
+      <div class="container secao-compacta">
+        <div class="grid-cards" id="lista-voluntariado"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         4. CAPACITAÇÃO
+         ===================================================== -->
+    <section id="capacitacao" class="pagina" data-titulo="Capacitação" aria-labelledby="capacitacao-titulo" hidden>
+      <div class="cabecalho-pagina">
+        <div class="container">
+          <p class="kicker">Desenvolvimento</p>
+          <h1 id="capacitacao-titulo" class="titulo-pagina">Capacitação</h1>
+          <p class="texto-grande">Cursos, trilhas, bootcamps e redes de desenvolvimento profissional.</p>
+        </div>
+      </div>
+      <div class="container secao-compacta">
+        <div class="grid-cards" id="lista-capacitacao"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         5. ACOLHIMENTO PSICOLÓGICO
+         ===================================================== -->
+    <section id="acolhimento" class="pagina" data-titulo="Acolhimento Psicológico" aria-labelledby="acolhimento-titulo" hidden>
+      <div class="cabecalho-pagina">
+        <div class="container">
+          <p class="kicker">Rede de apoio</p>
+          <h1 id="acolhimento-titulo" class="titulo-pagina">Acolhimento Psicológico</h1>
+          <p class="texto-grande">Serviços de escuta, apoio emocional e atendimento psicológico.</p>
+        </div>
+      </div>
+      <div class="container secao-compacta">
+        <div class="aviso-cuidado" role="note">
+          <strong>Precisa de ajuda agora?</strong> Ligue <a href="tel:188">188</a> (CVV, gratuito, 24 horas) ou, em emergências médicas, <a href="tel:192">192</a> (SAMU).
+        </div>
+        <div class="grid-cards" id="lista-acolhimento"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         6. MÃES EMPREENDEDORAS
+         ===================================================== -->
+    <section id="maes-empreendedoras" class="pagina" data-titulo="Mães Empreendedoras" aria-labelledby="maes-titulo" hidden>
+      <div class="cabecalho-pagina">
+        <div class="container">
+          <p class="kicker">Vitrine</p>
+          <h1 id="maes-titulo" class="titulo-pagina">Mães Empreendedoras</h1>
+          <p class="texto-grande">Conheça, contrate e compartilhe negócios e serviços criados por mulheres mães.</p>
+        </div>
+      </div>
+
+      <div class="container secao-compacta">
+        <div class="grid-cards" id="lista-vitrine"></div>
+
+        <div class="bloco-formulario" id="cadastro-vitrine">
+          <div class="bloco-formulario-intro">
+            <p class="kicker">Cadastre seu negócio</p>
+            <h2 class="titulo-secao">Quero aparecer na vitrine</h2>
+            <p>Qualquer mãe empreendedora pode se cadastrar. Cada envio passa por <strong>triagem</strong> e só aparece na vitrine depois de aprovado.</p>
+            <div id="meus-cadastros-vitrine" class="lista-envios" aria-live="polite"></div>
+          </div>
+
+          <form id="form-vitrine" class="formulario" novalidate>
+            <div class="campo">
+              <label for="vit-responsavel">Seu nome <span aria-hidden="true">*</span></label>
+              <input type="text" id="vit-responsavel" name="responsavel" required maxlength="80" autocomplete="name">
+            </div>
+            <div class="campo">
+              <label for="vit-negocio">Nome do negócio <span aria-hidden="true">*</span></label>
+              <input type="text" id="vit-negocio" name="negocio" required maxlength="80">
+            </div>
+            <div class="campo">
+              <label for="vit-categoria">Categoria <span aria-hidden="true">*</span></label>
+              <select id="vit-categoria" name="categoria" required>
+                <option value="">Selecione</option>
+                <option>Alimentação</option>
+                <option>Artesanato</option>
+                <option>Beleza e bem-estar</option>
+                <option>Educação</option>
+                <option>Moda</option>
+                <option>Serviços digitais</option>
+                <option>Outros</option>
+              </select>
+            </div>
+            <div class="campo">
+              <label for="vit-descricao">Descrição curta <span aria-hidden="true">*</span></label>
+              <textarea id="vit-descricao" name="descricao" required maxlength="280" rows="3" aria-describedby="vit-descricao-contador"></textarea>
+              <small id="vit-descricao-contador" class="campo-ajuda">0/280</small>
+            </div>
+            <div class="campo-linha">
+              <div class="campo">
+                <label for="vit-local">Cidade / atendimento</label>
+                <input type="text" id="vit-local" name="local" maxlength="80" placeholder="Ex.: On-line · todo o Brasil">
+              </div>
+              <div class="campo">
+                <label for="vit-link">Site ou rede social</label>
+                <input type="url" id="vit-link" name="link" maxlength="200" placeholder="https://">
+              </div>
+            </div>
+            <div class="campo">
+              <label for="vit-email">E-mail para contato <span aria-hidden="true">*</span></label>
+              <input type="email" id="vit-email" name="email" required maxlength="120" autocomplete="email">
+            </div>
+            <div class="campo campo-check">
+              <input type="checkbox" id="vit-consentimento" name="consentimento" required>
+              <label for="vit-consentimento">Concordo que meus dados sejam usados para a triagem do cadastro. <span aria-hidden="true">*</span></label>
+            </div>
+            <p class="form-erro" role="alert"></p>
+            <button type="submit" class="btn btn-primario">Enviar para triagem</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         7. EM BREVE / EM CONSTRUÇÃO
+         ===================================================== -->
+    <section id="em-breve" class="pagina" data-titulo="Em Breve" aria-labelledby="em-breve-titulo" hidden>
+      <div class="cabecalho-pagina">
+        <div class="container">
+          <p class="kicker">Em construção</p>
+          <h1 id="em-breve-titulo" class="titulo-pagina">Em Breve</h1>
+          <p class="texto-grande">Áreas que estão sendo construídas para as próximas etapas da Cuíca.</p>
+        </div>
+      </div>
+
+      <div class="container secao-compacta">
+        <!-- Mentoria -->
+        <section id="mentoria" class="bloco-formulario" aria-labelledby="mentoria-titulo">
+          <div class="bloco-formulario-intro">
+            <span class="selo-construcao">Em construção</span>
+            <h2 id="mentoria-titulo" class="titulo-secao">Mentoria</h2>
+            <p>A solicitação direta de mentoria ainda não está ativa no MVP. Enquanto isso, você pode registrar seu interesse em participar da rede:</p>
+            <ul class="lista-simples">
+              <li><strong>Como mentora:</strong> sujeito a requisitos e triagem.</li>
+              <li><strong>Como mentorada:</strong> conforme disponibilidade e triagem.</li>
+            </ul>
+            <p class="contador-mentoria" id="contador-mentoria" aria-live="polite"></p>
+          </div>
+
+          <form id="form-mentoria" class="formulario" novalidate>
+            <fieldset class="campo campo-opcoes">
+              <legend>Quero participar como <span aria-hidden="true">*</span></legend>
+              <div class="opcoes-pilula">
+                <input type="radio" id="ment-tipo-mentora" name="tipo" value="mentora" required>
+                <label for="ment-tipo-mentora">Mentora</label>
+                <input type="radio" id="ment-tipo-mentorada" name="tipo" value="mentorada">
+                <label for="ment-tipo-mentorada">Mentorada</label>
+              </div>
+            </fieldset>
+            <div class="campo-linha">
+              <div class="campo">
+                <label for="ment-nome">Nome <span aria-hidden="true">*</span></label>
+                <input type="text" id="ment-nome" name="nome" required maxlength="80" autocomplete="name">
+              </div>
+              <div class="campo">
+                <label for="ment-email">E-mail <span aria-hidden="true">*</span></label>
+                <input type="email" id="ment-email" name="email" required maxlength="120" autocomplete="email">
+              </div>
+            </div>
+            <div class="campo">
+              <label for="ment-area">Área de atuação ou interesse <span aria-hidden="true">*</span></label>
+              <input type="text" id="ment-area" name="area" required maxlength="100" placeholder="Ex.: Produto, Dados, Marketing">
+            </div>
+
+            <div class="campos-condicionais" data-para="mentora" hidden>
+              <div class="campo-linha">
+                <div class="campo">
+                  <label for="ment-experiencia">Tempo de experiência <span aria-hidden="true">*</span></label>
+                  <select id="ment-experiencia" name="experiencia" data-required>
+                    <option value="">Selecione</option>
+                    <option>3 a 5 anos</option>
+                    <option>5 a 10 anos</option>
+                    <option>Mais de 10 anos</option>
+                  </select>
+                </div>
+                <div class="campo">
+                  <label for="ment-disponibilidade">Disponibilidade mensal <span aria-hidden="true">*</span></label>
+                  <select id="ment-disponibilidade" name="disponibilidade" data-required>
+                    <option value="">Selecione</option>
+                    <option>1 hora</option>
+                    <option>2 a 3 horas</option>
+                    <option>4 horas ou mais</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="campos-condicionais" data-para="mentorada" hidden>
+              <div class="campo">
+                <label for="ment-objetivo">Principal objetivo <span aria-hidden="true">*</span></label>
+                <select id="ment-objetivo" name="objetivo" data-required>
+                  <option value="">Selecione</option>
+                  <option>Recolocação profissional</option>
+                  <option>Transição de carreira</option>
+                  <option>Crescimento na carreira atual</option>
+                  <option>Empreender</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="campo">
+              <label for="ment-mensagem">Conte um pouco mais (opcional)</label>
+              <textarea id="ment-mensagem" name="mensagem" rows="3" maxlength="400"></textarea>
+            </div>
+            <div class="campo campo-check">
+              <input type="checkbox" id="ment-consentimento" name="consentimento" required>
+              <label for="ment-consentimento">Entendo que o cadastro passa por triagem. <span aria-hidden="true">*</span></label>
+            </div>
+            <p class="form-erro" role="alert"></p>
+            <button type="submit" class="btn btn-primario">Registrar interesse</button>
+          </form>
+        </section>
+
+        <!-- Parceiros -->
+        <section id="parceiros" class="cartao-moldura cartao-parceiros" aria-labelledby="parceiros-titulo">
+          <span class="selo-construcao">Em construção</span>
+          <h2 id="parceiros-titulo" class="titulo-secao">Parceiros</h2>
+          <p>Em breve, esta área trará parceiros com descontos, benefícios e oportunidades para a comunidade Cuíca.</p>
+          <ul class="lista-badges" aria-label="Exemplos de parceiros previstos">
+            <li class="badge-beneficio">Escolas de idiomas</li>
+            <li class="badge-beneficio">Plataformas de babá</li>
+            <li class="badge-beneficio">Serviços afins</li>
+          </ul>
+        </section>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         8. PITCH
+         ===================================================== -->
+    <section id="pitch" class="pagina" data-titulo="Pitch" aria-labelledby="pitch-titulo" hidden>
+      <div class="cabecalho-pagina">
+        <div class="container">
+          <p class="kicker">Desafio Tech Sisters</p>
+          <h1 id="pitch-titulo" class="titulo-pagina">Pitch</h1>
+          <p class="texto-grande">Apresentação da Cuíca em até 5 minutos.</p>
+        </div>
+      </div>
+      <div class="container secao-compacta">
+        <div class="pitch-moldura">
+          <div class="pitch-player" id="pitch-player"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-marca">
+        <a href="#topo" class="brand-logo brand-logo--footer" aria-label="Cuíca - Página inicial">
+          <svg class="brand-icon" viewBox="0 0 64 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <!-- Corpo e cauda enrolada da mãe cuíca -->
+            <path d="M14 29C14 22 20 17 29 17C38 17 44 21 46 27C48 27 54 25 56 19C58 13 54 9 49 11C46 12 46 16 49 17" stroke="#3E2F26" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- Cabeça e focinho -->
+            <path d="M14 29L8 27C6.5 26.5 6.5 25 8 24.5L15 21" stroke="#3E2F26" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- Orelha da mãe -->
+            <path d="M16 19C15 15 19 14 20 18" stroke="#3E2F26" stroke-width="1.8" stroke-linecap="round"/>
+            <circle cx="17.8" cy="17.5" r="1.2" fill="#E89CA8"/>
+            <!-- Mancha do olho e nariz -->
+            <ellipse cx="13.5" cy="24" rx="2.2" ry="1.4" fill="#3E2F26"/>
+            <circle cx="13.3" cy="23.8" r="0.5" fill="#FFFFFF"/>
+            <circle cx="7.5" cy="25.8" r="1.3" fill="#E89CA8"/>
+            <!-- Patinhas -->
+            <path d="M19 30V35M25 30V35M38 30V35M43 29V35" stroke="#3E2F26" stroke-width="2" stroke-linecap="round"/>
+            <!-- Filhote nas costas -->
+            <path d="M25 17C26 12 31 11 35 13C38 14.5 39 17 38 19" stroke="#3E2F26" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M27 12.5C26.5 10.5 28.5 10 29 12" stroke="#3E2F26" stroke-width="1.5" stroke-linecap="round"/>
+            <circle cx="28" cy="14.2" r="1" fill="#3E2F26"/>
+          </svg>
+          <span class="brand-name">Cu<span class="brand-i">i<span class="brand-accent">´</span></span>ca</span>
+        </a>
+        <p class="footer-frase">Carregar junto. Abrir caminhos.</p>
+      </div>
+      <nav aria-label="Navegação do rodapé">
+        <ul class="footer-nav">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#oportunidades">Oportunidades</a></li>
+          <li><a href="#voluntariado">Voluntariado</a></li>
+          <li><a href="#capacitacao">Capacitação</a></li>
+          <li><a href="#acolhimento">Acolhimento</a></li>
+          <li><a href="#maes-empreendedoras">Mães Empreendedoras</a></li>
+          <li><a href="#em-breve">Em Breve</a></li>
+          <li><a href="#pitch">Pitch</a></li>
+        </ul>
+      </nav>
+      <a href="#inicio" class="voltar-topo">Voltar ao topo <span aria-hidden="true">↑</span></a>
+    </div>
+    <p class="footer-rodape container">Cuíca · Projeto para o desafio Tech Sisters · 2026</p>
+  </footer>
+
+  <!-- ============ MODAL: INDICAR OPORTUNIDADE ============ -->
+  <dialog id="modal-sugerir" class="modal" aria-labelledby="modal-sugerir-titulo">
+    <form id="form-sugerir" class="formulario" novalidate>
+      <div class="modal-cabecalho">
+        <h2 id="modal-sugerir-titulo" class="titulo-secao">Indique uma oportunidade</h2>
+        <button type="button" class="modal-fechar" data-fechar-modal aria-label="Fechar">×</button>
+      </div>
+      <p class="modal-intro">Vagas ficam no ar por 3 meses. Bancos de talentos ficam abertos sempre.</p>
+
+      <fieldset class="campo campo-opcoes">
+        <legend>Tipo <span aria-hidden="true">*</span></legend>
+        <div class="opcoes-pilula">
+          <input type="radio" id="sug-tipo-vaga" name="tipo" value="vaga" required checked>
+          <label for="sug-tipo-vaga">Vaga</label>
+          <input type="radio" id="sug-tipo-banco" name="tipo" value="banco-de-talentos">
+          <label for="sug-tipo-banco">Banco de talentos</label>
+        </div>
+      </fieldset>
+      <div class="campo">
+        <label for="sug-empresa">Empresa ou organização <span aria-hidden="true">*</span></label>
+        <input type="text" id="sug-empresa" name="empresa" required maxlength="80">
+      </div>
+      <div class="campo">
+        <label for="sug-titulo">Título da vaga ou programa <span aria-hidden="true">*</span></label>
+        <input type="text" id="sug-titulo" name="titulo" required maxlength="120">
+      </div>
+      <div class="campo">
+        <label for="sug-link">Link oficial <span aria-hidden="true">*</span></label>
+        <input type="url" id="sug-link" name="link" required maxlength="300" placeholder="https://">
+      </div>
+      <div class="campo-linha">
+        <div class="campo">
+          <label for="sug-modalidade">Modalidade <span aria-hidden="true">*</span></label>
+          <select id="sug-modalidade" name="modalidade" required>
+            <option value="">Selecione</option>
+            <option value="Remoto">Remoto</option>
+            <option value="Híbrido">Híbrido</option>
+            <option value="Flexível">Flexível</option>
+            <option value="Presencial">Presencial</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="sug-beneficios">Benefícios (separe por vírgula)</label>
+          <input type="text" id="sug-beneficios" name="beneficios" maxlength="200" placeholder="Ex.: Creche, Home office">
+        </div>
+      </div>
+      <div class="campo campo-check">
+        <input type="checkbox" id="sug-afirmativa" name="afirmativa">
+        <label for="sug-afirmativa">É uma vaga ou programa afirmativo para mulheres</label>
+      </div>
+      <p class="form-erro" role="alert"></p>
+      <div class="modal-acoes">
+        <button type="button" class="btn btn-contorno" data-fechar-modal>Cancelar</button>
+        <button type="submit" class="btn btn-primario">Publicar indicação</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Toast de feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
